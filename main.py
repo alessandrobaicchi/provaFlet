@@ -1,6 +1,6 @@
 import flet as ft
 
-
+# Setting
 def main(page: ft.Page):
     mytext = ft.Text("Ciao da TdP 2026", size = 24, color = "red")
     page.controls.append(mytext)
